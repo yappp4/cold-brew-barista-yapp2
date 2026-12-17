@@ -20,7 +20,7 @@ at most 180 characters — to `entry.txt` in the output directory
 ## Run
 
 ```sh
-node main.mjs
+node main.ts
 ```
 
 It prints the recipe and its character count, and writes the same line
